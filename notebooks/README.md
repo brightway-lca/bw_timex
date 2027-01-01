@@ -2,13 +2,13 @@
 
 This folder is the single source of truth for all `bw_timex` notebooks. The pages in the
 [Examples section of the docs](https://docs.brightway.dev/projects/bw-timex/en/latest/content/examples/)
-are generated from the notebooks in `tutorials/`, `examples/` and `advanced/` by
+are generated from the notebooks in `tutorials/`, `case_studies/` and `advanced/` by
 `docs/convert_notebooks.py` - so edit the notebook, never the generated Markdown.
 
 | Folder | What's in it | Published to the docs |
 | --- | --- | --- |
 | [`tutorials/`](tutorials) | Step-by-step walk-throughs that build their own data, runnable anywhere | yes (except `1_getting_started`, which the User Guide covers) |
-| [`examples/`](examples) | Complete case studies on ecoinvent + [premise](https://github.com/polca/premise) data | yes |
+| [`case_studies/`](case_studies) | Complete case studies on ecoinvent + [premise](https://github.com/polca/premise) data | yes |
 | [`advanced/`](advanced) | Deep dives into one optional feature each | yes |
 | [`teaching/`](teaching) | Course material: a guided example plus an exercise and its solution | no |
 | [`development/`](development) | Benchmarking and other maintainer scratch space | no |
@@ -33,9 +33,9 @@ it expects.
 
 | Notebook | What it shows |
 | --- | --- |
-| [`electric_vehicle_premise.ipynb`](examples/electric_vehicle_premise.ipynb) | The same electric car on ecoinvent + premise data, in as few steps as possible |
-| [`electric_vehicle_premise_detailed.ipynb`](examples/electric_vehicle_premise_detailed.ipynb) | The same premise case study with every modelling step and option spelled out |
-| [`paper_case_study.ipynb`](examples/paper_case_study.ipynb) | The case study and figures of our paper on time-explicit LCA |
+| [`electric_vehicle_premise.ipynb`](case_studies/electric_vehicle_premise.ipynb) | The same electric car on ecoinvent + premise data, in as few steps as possible |
+| [`electric_vehicle_premise_detailed.ipynb`](case_studies/electric_vehicle_premise_detailed.ipynb) | The same premise case study with every modelling step and option spelled out |
+| [`paper_case_study.ipynb`](case_studies/paper_case_study.ipynb) | The case study and figures of our paper on time-explicit LCA |
 
 ## Advanced
 
@@ -44,7 +44,7 @@ it expects.
 | [`background_temporal_distributions.ipynb`](advanced/background_temporal_distributions.ipynb) | Temporal distributions *inside* background databases, via `traverse_background` | no |
 | [`background_temporal_distributions_premise.ipynb`](advanced/background_temporal_distributions_premise.ipynb) | The same feature on ecoinvent + premise data | yes |
 | [`uncertainty_with_datapackages.ipynb`](advanced/uncertainty_with_datapackages.ipynb) | Scenarios, sensitivity and Monte Carlo on a solved `TimexLCA` via extra `bw_processing` datapackages | no |
-| [`scenario_comparison.ipynb`](advanced/scenario_comparison.ipynb) | `TimexLCASettings`, repeated `TimexLCA.run()`, and `TimexLCA.compare()` on ecoinvent + premise data | yes |
+| [`5_scenario_comparison.ipynb`](tutorials/5_scenario_comparison.ipynb) | `TimexLCASettings`, repeated `TimexLCA.run()`, and `TimexLCA.compare()` on ecoinvent + premise data | yes |
 
 ## Teaching
 
